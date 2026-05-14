@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Psicólogo | Atendimento Psicológico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Dr. João Silva</div>
+
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav id="menu">
+    <ul>
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#servicos">Atendimento</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+</header>
+
+<section id="inicio" class="banner">
+  <div class="banner-text">
+    <h1>Cuide da sua saúde mental</h1>
+    <p>Atendimento psicológico com empatia, ética e sigilo</p>
+    <a href="https://wa.me/5599999999999?text=Olá,%20gostaria%20de%20agendar%20uma%20consulta." class="btn">Agendar pelo WhatsApp</a>
+  </div>
+</section>
+
+<section id="servicos" class="servicos">
+  <h2>Atendimento</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Terapia Individual</h3>
+      <p>Acompanhamento personalizado para adultos.</p>
+    </div>
+    <div class="card">
+      <h3>Ansiedade e Estresse</h3>
+      <p>Estratégias para lidar com emoções e rotina.</p>
+    </div>
+    <div class="card">
+      <h3>Depressão</h3>
+      <p>Suporte profissional para momentos difíceis.</p>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="sobre">
+  <h2>Sobre</h2>
+  <p>Sou psicólogo clínico com experiência no atendimento de adultos, utilizando abordagens baseadas em evidências para promover equilíbrio emocional e qualidade de vida.</p>
+</section>
+
+<section id="contato" class="contato">
+  <h2>Contato</h2>
+  <p>Agende sua consulta de forma rápida pelo WhatsApp.</p>
+  <a href="https://wa.me/5599999999999?text=Olá,%20gostaria%20de%20agendar%20uma%20consulta." class="btn">Falar no WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2026 Atendimento Psicológico - Todos os direitos reservados</p>
+</footer>
+
+<!-- Botão flutuante -->
+<a href="https://wa.me/5599999999999?text=Olá,%20gostaria%20de%20agendar%20uma%20consulta." 
+   class="whatsapp-float" target="_blank">💬</a>
+
+<script>
+
+const hamburger = document.getElementById('hamburger');
+const menu = document.getElementById('menu');
+
+hamburger.addEventListener('click', () => {
+  menu.classList.toggle('active');
+});
+
+</script>
+</body>
+</html>
